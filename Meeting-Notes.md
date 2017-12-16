@@ -30,3 +30,11 @@ Marshall:
 
 Andrew:
 * Research technologies to be used in Project
+
+
+## Manager's Decision
+
+Start with Unity: Yolo. Everyone downloads Unity.
+
+Step 1 in Unity: Square colliding with a circle. Square hits circle, game starts over.
+
