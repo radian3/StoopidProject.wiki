@@ -1,4 +1,4 @@
-# Job Positions
+## Job Positions
 
 George: Project Manager/Entry Level Software Engineer
 
